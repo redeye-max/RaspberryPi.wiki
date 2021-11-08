@@ -31,10 +31,10 @@ TODO:
 
 We will need the RaspberryPi board often so place it on the table (not the dining table) that is easily accessible.
 
-Configuration option 1.  
+### Configuration option 1.  
 If you have a spare display and Keyboard then it is easies and least effort to connect a mouse, keyboard and display to the RaspberryPi directly to USB. Connect the RaspberryPi to the network just like you connect your phone to a wifi or follow instruction on https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking. The default username is **pi** and password is **raspberry**
 
-Configuration option 2.   
+###Configuration option 2.   
 If you do not have a spare display and Keyboard then I would recommend either
 * doing the wifi setup as above then once you connect to network then remove/return the keyboard and display to what ever it was connect to. OR
 * Connect to wired network directly 
