@@ -9,12 +9,12 @@ Before we start - Basic knowledge about Python is expected. Using python you sho
 >       pass
 >    function()
 3. Write conditional statement
-`    if condition_expression_1:`
-        `pass`
-    `elif condition_expression_2:`
-        `pass`
+`    if condition_expression_1:  `
+        `pass `
+    `elif condition_expression_2:  `
+        `pass `
     `else:`
-        `pass`
+        `pass `
 4. Write loops using for and while statements
 >    while True:
 >       pass
