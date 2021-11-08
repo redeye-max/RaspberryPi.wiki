@@ -12,7 +12,7 @@ Before we start - Basic knowledge about Python is expected. Using python you sho
 `    if condition_expression_1:  `
         `pass `
     `elif condition_expression_2:  `
-        `pass `
+        `pass. `
     `else:`
         `pass `
 4. Write loops using for and while statements
