@@ -8,7 +8,7 @@ Before we start - Basic knowledge about Python is expected. Using python you sho
 >    def function():
 >       pass
 >    function()
-3. Write conditional statement
+3. Write conditional statement  
 `    if condition_expression_1:  `  
         `pass `
     `elif condition_expression_2:  `
