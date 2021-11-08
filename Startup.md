@@ -2,9 +2,9 @@ Welcome to the RaspberryPi wiki! It is a resource to give a taste about electron
 
 ## Prerequisite
 Before we start - Basic knowledge about Python is expected. Using python you should be able to
-1. run a python program
+1. run a python program. 
 `    ./python_program`
-2. Write and call function/def
+2. Write and call function/def. 
 `    def function():`    
 `       pass  `  
 `    function()`   
@@ -24,16 +24,18 @@ There are large number of online tutorial available to brush up you python skill
 
 
 ## Board Setup
-
+TODO:  
 
  
-## Set up development environment
+## Development environment setup
 
 We will need the RaspberryPi board often so place it on the table (not the dining table) that is easily accessible.
 
-Configuration option 1. If you have a spare display and Keyboard then it is easies and least effort to connect a mouse, keyboard and display to the RaspberryPi directly to USB. Connect the RaspberryPi to the network just like you connect your phone to a wifi or follow instruction on https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking. The default username is **pi** and password is **raspberry**
+Configuration option 1.  
+If you have a spare display and Keyboard then it is easies and least effort to connect a mouse, keyboard and display to the RaspberryPi directly to USB. Connect the RaspberryPi to the network just like you connect your phone to a wifi or follow instruction on https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking. The default username is **pi** and password is **raspberry**
 
-Configuration option 2. If you do not have a spare display and Keyboard then I would recommend either
+Configuration option 2.   
+If you do not have a spare display and Keyboard then I would recommend either
 * doing the wifi setup as above then once you connect to network then remove/return the keyboard and display to what ever it was connect to. OR
 * Connect to wired network directly 
 
@@ -46,10 +48,10 @@ Installing the below extension package makes the development process easy. To in
 If you used configuration option 2
 Connecting to a RaspberryPi hostname "raspberrypi" using https://code.visualstudio.com/docs/remote/ssh#_remember-hosts-and-advanced-settings
 
-TODO:more updates
+TODO:Create a setup video
 
 ## Cloning the git repository
-TODO:
+TODO: 
 
 
 
