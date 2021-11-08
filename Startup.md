@@ -6,7 +6,7 @@ Before we start - Basic knowledge about Python is expected. Using python you sho
 `    ./python_program`
 2. Write and call function/def. 
 `    def function():`    
-`       pass  `  
+  `       pass  `  
 `    function()`   
 3. Write conditional statement  
 `    if condition_expression_1:`  
